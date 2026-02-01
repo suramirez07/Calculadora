@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="CalculadoraServlet">
+            <label>Primer número: </label><br>
+            <input type = "number" name = "txtprNumero" /><br>
+            
+            <label>Segundo número: </label><br>
+            <input type = "number" name = "txtsgNumero" /><br>
+            <br>
+            <label>Operación matemática: </label><br>
+            <select name="operacion" id="operacion">
+            <option value="suma">Suma</option>
+            <option value="resta">Resta</option>
+            <option value="multiplicacion">Multiplicación</option>
+            <option value="division">División</option>
+            </select>
+            <br>
+            <br>
+            <input type="submit" value="Calcular">
+        </form>
+    </body>
+</html>
